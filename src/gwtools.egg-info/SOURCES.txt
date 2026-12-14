@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/gwtools/__init__.py
+src/gwtools/data.py
+src/gwtools.egg-info/PKG-INFO
+src/gwtools.egg-info/SOURCES.txt
+src/gwtools.egg-info/dependency_links.txt
+src/gwtools.egg-info/top_level.txt
